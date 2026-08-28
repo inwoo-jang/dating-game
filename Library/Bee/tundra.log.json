@@ -659,4 +659,24 @@
 {"msg":"newNode","annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Common.pdb","index":168}
 {"msg":"runNodeAction","annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Common.pdb","displayName":"Copying Unity.Multiplayer.Center.Common.pdb","index":168}
 {"msg":"newNode","annotation":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/Unity.Multiplayer.Center.Common.ref.dll_70C63ADD63245F54.mvfrm","index":161}
-{"msg":"runNodeAction","annotation":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/Unity.Multiplayer.Center.Common.ref.dll_70C63ADD63245F54.mvfrm","displayName":"Checki
+{"msg":"runNodeAction","annotation":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/Unity.Multiplayer.Center.Common.ref.dll_70C63ADD63245F54.mvfrm","displayName":"Checking for moved APIs","index":161}
+{"msg":"newNode","annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Common.dll","index":167}
+{"msg":"runNodeAction","annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Common.dll","displayName":"Copying Unity.Multiplayer.Center.Common.dll","index":167}
+{"msg":"noderesult","processed_node_count":162,"number_of_nodes_ever_queued":170,"annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Common.pdb","index":168,"exitcode":0,"outputfile":"Library/ScriptAssemblies/Unity.Multiplayer.Center.Common.pdb"}
+{"msg":"noderesult","processed_node_count":163,"number_of_nodes_ever_queued":170,"annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Common.dll","index":167,"exitcode":0,"outputfile":"Library/ScriptAssemblies/Unity.Multiplayer.Center.Common.dll"}
+{"msg":"noderesult","processed_node_count":164,"number_of_nodes_ever_queued":170,"annotation":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/Unity.Multiplayer.Center.Common.ref.dll_70C63ADD63245F54.mvfrm","index":161,"exitcode":0,"outputfile":"Library/Bee/artifacts/mvdfrm/Unity.Multiplayer.Center.Common.ref.dll_70C63ADD63245F54.mvfrm"}
+{"msg":"newNode","annotation":"MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.dll.mvfrm","index":166}
+{"msg":"runNodeAction","annotation":"MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.dll.mvfrm","displayName":"Checking for moved APIs","index":166}
+{"msg":"noderesult","processed_node_count":165,"number_of_nodes_ever_queued":170,"annotation":"MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.dll.mvfrm","index":166,"exitcode":0,"outputfile":"Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.dll.mvfrm"}
+{"msg":"newNode","annotation":"Csc Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.dll (+2 others)","index":160}
+{"msg":"cachemiss","annotation":"Csc Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.dll (+2 others)","index":160,"inputSignature":"00f8dfca84d93d716b3c21322c1ecaed"}
+{"msg":"runNodeAction","annotation":"Csc Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.dll (+2 others)","displayName":"Compiling C# (Unity.Multiplayer.Center.Editor)","index":160}
+{"msg":"noderesult","processed_node_count":166,"number_of_nodes_ever_queued":170,"annotation":"Csc Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.dll (+2 others)","index":160,"exitcode":0,"outputfile":"Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.dll"}
+{"msg":"newNode","annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.pdb","index":170}
+{"msg":"runNodeAction","annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.pdb","displayName":"Copying Unity.Multiplayer.Center.Editor.pdb","index":170}
+{"msg":"newNode","annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.dll","index":169}
+{"msg":"runNodeAction","annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.dll","displayName":"Copying Unity.Multiplayer.Center.Editor.dll","index":169}
+{"msg":"noderesult","processed_node_count":167,"number_of_nodes_ever_queued":170,"annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.pdb","index":170,"exitcode":0,"outputfile":"Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.pdb"}
+{"msg":"noderesult","processed_node_count":168,"number_of_nodes_ever_queued":170,"annotation":"CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.dll","index":169,"exitcode":0,"outputfile":"Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.dll"}
+{"msg":"newNode","annotation":"ScriptAssemblies","index":6}
+{"msg":"runNodeAction","annotation":"ScriptAssemblies","index":6}

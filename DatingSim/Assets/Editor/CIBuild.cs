@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Reflection;
@@ -27,8 +28,8 @@ namespace DatingSim.EditorTools
             {
                 ImportTmpEssentials();
                 FontSetup.CreateOrLoad();
-                ProjectSetup.BuildAll();
-                CharacterSpriteImporter.Import();
+                EnsureScenes();                    // 이미 있으면 건드리지 않는다
+                CharacterSpriteImporter.Import();  // 스프라이트 연결만 (파괴적이지 않음)
                 ConfigurePlayer();
 
                 string output = Path.GetFullPath(Path.Combine(Directory.GetCurrentDirectory(), OutputDir));
@@ -65,6 +66,40 @@ namespace DatingSim.EditorTools
                 Debug.LogError($"[CIBuild] EXCEPTION {e}");
                 if (Application.isBatchMode) EditorApplication.Exit(1);
             }
+        }
+
+        /// <summary>
+        /// 씬이 하나라도 없을 때만 스켈레톤을 생성한다.
+        /// 이미 있으면 절대 덮어쓰지 않는다 — 에디터에서 손으로 다듬은 씬을
+        /// 빌드 한 번에 날려버리면 안 되기 때문이다.
+        /// 씬을 처음 상태로 되돌리고 싶으면 Tools ▸ DatingSim ▸ Build Project Skeleton 을 직접 쓴다.
+        /// </summary>
+        static void EnsureScenes()
+        {
+            string[] required = { "Boot", "Title", "Prologue", "Main", "Ending" };
+            var missing = new List<string>();
+            foreach (var name in required)
+                if (!File.Exists($"Assets/Scenes/{name}.unity")) missing.Add(name);
+
+            if (missing.Count == 0)
+            {
+                Debug.Log("[CIBuild] 씬이 모두 존재합니다. 기존 씬을 그대로 사용합니다.");
+                RegisterScenesIfNeeded(required);
+                return;
+            }
+
+            Debug.Log($"[CIBuild] 씬 없음({string.Join(", ", missing)}) → 스켈레톤 생성");
+            ProjectSetup.BuildAll();
+        }
+
+        static void RegisterScenesIfNeeded(string[] required)
+        {
+            if (EditorBuildSettings.scenes.Length == required.Length) return;
+
+            var list = new List<EditorBuildSettingsScene>();
+            foreach (var name in required)
+                list.Add(new EditorBuildSettingsScene($"Assets/Scenes/{name}.unity", true));
+            EditorBuildSettings.scenes = list.ToArray();
         }
 
         /// <summary>

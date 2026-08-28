@@ -33,6 +33,19 @@ namespace DatingSim.EditorTools
         [MenuItem("Tools/DatingSim/Build Project Skeleton")]
         public static void BuildAll()
         {
+            // 이 작업은 씬을 처음부터 다시 만든다. 손으로 편집한 내용은 사라진다.
+            if (Directory.Exists(ScenePath) && Directory.GetFiles(ScenePath, "*.unity").Length > 0
+                && !Application.isBatchMode)
+            {
+                bool proceed = EditorUtility.DisplayDialog(
+                    "씬을 다시 만듭니다",
+                    "Boot / Title / Prologue / Main / Ending 씬을 처음 상태로 새로 만듭니다.\n\n" +
+                    "에디터에서 직접 편집한 내용(오브젝트 추가, 위치 조정, 컴포넌트 설정)은 모두 사라집니다.\n\n" +
+                    "계속할까요?",
+                    "새로 만들기", "취소");
+                if (!proceed) return;
+            }
+
             EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo();
             _font = null;
 

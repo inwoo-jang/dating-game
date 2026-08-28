@@ -16,3 +16,112 @@ params: {}
 [2026-08-28T05:34:30.574Z][INFO] project:resolve-packages <-- Request received
 params: {}
 [2026-08-28T05:34:31.009Z][INFO] project:resolve-packages --> 200 (435 ms)
+[2026-08-28T05:34:35.474Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-28T05:34:35.484Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-28T05:34:35.520Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-08-28T05:34:35.523Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-08-28T05:34:35.523Z][INFO] project:list-packages --> 200 (50 ms)
+[2026-08-28T05:34:35.540Z][INFO] project:list-packages --> 200 (56 ms)
+[2026-08-28T05:34:37.212Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-28T05:34:37.249Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-28T05:34:37.294Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-08-28T05:34:37.317Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-08-28T05:34:37.403Z][INFO] project:list-packages --> 200 (192 ms)
+[2026-08-28T05:34:37.403Z][INFO] project:list-packages --> 200 (154 ms)
+[2026-08-28T05:34:39.536Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-28T05:34:39.891Z][INFO] project:list-packages --> 200 (355 ms)
+[2026-08-28T05:34:44.053Z][INFO] packages:get-all-packageinfo --> 200 (6736 ms)
+[2026-08-28T05:34:44.334Z][INFO] packages:get-all-packageinfo --> 200 (7040 ms)
+[2026-08-28T05:34:44.894Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.addressables@2.9.1"
+}
+[2026-08-28T05:34:44.905Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ads.ios-support@1.0.1"
+}
+[2026-08-28T05:34:44.914Z][INFO] packages:get-packageinfo --> 200 (20 ms)
+[2026-08-28T05:34:44.915Z][INFO] packages:get-packageinfo --> 200 (10 ms)
+[2026-08-28T05:34:44.915Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.learn.iet-framework@5.0.4"
+}
+[2026-08-28T05:34:44.922Z][INFO] packages:get-packageinfo --> 200 (7 ms)
+[2026-08-28T05:34:44.927Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.learn.iet-framework.authoring@1.5.4"
+}
+[2026-08-28T05:34:44.932Z][INFO] packages:get-packageinfo --> 200 (5 ms)
+[2026-08-28T05:34:44.938Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.project-auditor-rules@1.0.3"
+}
+[2026-08-28T05:34:44.943Z][INFO] packages:get-packageinfo --> 200 (5 ms)
+[2026-08-28T05:34:44.948Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.scriptablebuildpipeline@2.6.2"
+}
+[2026-08-28T05:34:44.958Z][INFO] packages:get-packageinfo --> 200 (10 ms)
+[2026-08-28T05:34:44.959Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.androidxr-openxr@1.3.1"
+}
+[2026-08-28T05:34:44.965Z][INFO] packages:get-packageinfo --> 200 (6 ms)
+[2026-08-28T05:34:44.969Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arcore@6.5.0"
+}
+[2026-08-28T05:34:44.978Z][INFO] packages:get-packageinfo --> 200 (9 ms)
+[2026-08-28T05:34:44.980Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arfoundation@6.5.0"
+}
+[2026-08-28T05:34:44.991Z][INFO] packages:get-packageinfo --> 200 (11 ms)
+[2026-08-28T05:34:44.991Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arkit@6.5.0"
+}
+[2026-08-28T05:34:45.000Z][INFO] packages:get-packageinfo --> 200 (9 ms)
+[2026-08-28T05:34:45.001Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.hands@1.8.1"
+}
+[2026-08-28T05:34:45.008Z][INFO] packages:get-packageinfo --> 200 (7 ms)
+[2026-08-28T05:34:45.012Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.interaction.toolkit@3.5.1"
+}
+[2026-08-28T05:34:45.021Z][INFO] packages:get-packageinfo --> 200 (9 ms)
+[2026-08-28T05:34:45.023Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.management@4.6.1"
+}
+[2026-08-28T05:34:45.034Z][INFO] packages:get-packageinfo --> 200 (11 ms)
+[2026-08-28T05:34:45.034Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.meta-openxr@2.5.1"
+}
+[2026-08-28T05:34:45.040Z][INFO] packages:get-packageinfo --> 200 (6 ms)
+[2026-08-28T05:34:45.045Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.openxr@1.17.1"
+}
+[2026-08-28T05:34:45.051Z][INFO] packages:get-packageinfo --> 200 (6 ms)
+[2026-08-28T05:34:45.055Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.friends@1.1.1"
+}
+[2026-08-28T05:34:45.061Z][INFO] packages:get-packageinfo --> 200 (6 ms)
+[2026-08-28T05:34:45.067Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.moderation@1.0.2"
+}
+[2026-08-28T05:34:45.071Z][INFO] packages:get-packageinfo --> 200 (4 ms)
