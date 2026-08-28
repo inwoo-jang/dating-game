@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    { "id": "male02_intro_01", "speaker": "narration", "background": "street",
+      "text": "톡이 하나 왔다. 딱 두 줄이었다.", "next": "male02_intro_02" },
+
+    { "id": "male02_intro_02", "speaker": "male02", "expression": "neutral", "background": "street",
+      "text": "안녕하세요, 민석입니다.\n3시랑 7시 중에 편한 쪽으로 말씀 주세요.",
+      "choices": [
+        { "text": "오후 3시요.", "affection": 1, "trust": 2, "setFlags": ["male02_daytime"], "next": "male02_day_01" },
+        { "text": "오후 7시요.", "affection": 2, "trust": 0, "attraction": 2, "setFlags": ["male02_night"], "next": "male02_night_01" },
+        { "text": "민석 씨는 언제가 편한데요?", "affection": 2, "trust": 1, "next": "male02_intro_pick" }
+      ] },
+
+    { "id": "male02_intro_pick", "speaker": "male02", "expression": "neutral", "background": "street",
+      "text": "…7시요.\n\n이유는 쓰지 않았다.",
+      "setFlags": ["male02_night"], "next": "male02_night_01" },
+
+    { "id": "male02_day_01", "speaker": "narration", "background": "cafe",
+      "text": "오후 세 시. 정확히 세 시에 문이 열렸다.\n한 번에 알아봤다. 그쪽이 훨씬 컸다.", "next": "male02_day_02" },
+
+    { "id": "male02_day_02", "speaker": "male02", "expression": "neutral", "background": "cafe",
+      "text": "생각보다 일찍 오셨네요.",
+      "choices": [
+        { "text": "민석 씨도요.", "affection": 1, "trust": 3, "next": "male02_day_03a" },
+        { "text": "기다리는 거 싫어해서요.", "affection": 2, "trust": 2, "next": "male02_day_03b" },
+        { "text": "말 짧으시네요.", "affection": 3, "trust": 0, "attraction": 2, "setFlags": ["challengedMale02"], "next": "male02_day_03c" }
+      ] },
+
+    { "id": "male02_day_03a", "speaker": "male02", "expression": "neutral", "background": "cafe",
+      "text": "네.\n\n대화가 거기서 한 번 끊겼다. 그는 불편해 보이지 않았다.", "next": "male02_first_end" },
+
+    { "id": "male02_day_03b", "speaker": "male02", "expression": "neutral", "background": "cafe",
+      "text": "저도요.\n\n처음으로 눈이 마주쳤다.", "next": "male02_first_end" },
+
+    { "id": "male02_day_03c", "speaker": "male02", "expression": "smile", "background": "cafe",
+      "text": "…자주 듣는 말인데,\n앞에서 말한 사람은 처음이네요.", "next": "male02_first_end" },
+
+    { "id": "male02_night_01", "speaker": "narration", "background": "restaurant",
+      "text": "저녁 일곱 시. 조명이 낮은 가게였다.\n그는 벽 쪽 자리에 앉아 있었다.", "next": "male02_night_02" },
+
+    { "id": "male02_night_02", "speaker": "male02", "expression": "neutral", "background": "restaurant",
+      "text": "메뉴는 제가 시켜도 돼요?\n…못 드시는 거 있으면 말하고요.", "next": "male02_night_03" },
+
+    { "id": "male02_night_03", "speaker": "narration", "background": "restaurant",
+      "text": "말수는 적었지만 물컵이 빌 때마다 채워졌다.\n접시가 비었다.", "next": "male02_night_04" },
+
+    { "id": "male02_night_04", "speaker": "male02", "expression": "neutral", "background": "restaurant",
+      "text": "가실래요, 아니면.",
+      "choices": [
+        { "text": "한잔 더 해요.", "affection": 2, "trust": 0, "attraction": 6, "setFlags": ["male02_drank"], "next": "male02_drink_01" },
+        { "text": "카페 가서 얘기해요.", "affection": 2, "trust": 4, "next": "male02_cafe_01" },
+        { "text": "오늘은 여기까지 할게요.", "affection": 0, "trust": 3, "next": "male02_first_end" }
+      ] },
+
+    { "id": "male02_drink_01", "speaker": "narration", "background": "bar",
+      "text": "위스키 두 잔. 그는 셔츠 소매를 걷었다.\n말은 여전히 짧았지만, 문장 사이의 간격이 줄었다.", "next": "male02_drink_02" },
+
+    { "id": "male02_drink_02", "speaker": "male02", "expression": "close", "background": "bar",
+      "text": "저 오늘 안 나오려고 했어요.",
+      "choices": [
+        { "text": "왜 나왔는데요?", "affection": 3, "trust": 0, "attraction": 6, "next": "male02_drink_03a" },
+        { "text": "지금은 후회해요?", "affection": 4, "trust": 2, "attraction": 4, "next": "male02_drink_03b" }
+      ] },
+
+    { "id": "male02_drink_03a", "speaker": "male02", "expression": "close", "background": "bar",
+      "text": "사진 보고요.\n\n…라고 말할 줄 알았죠.\n지연이가 하도 그쪽 얘기를 해서요.", "next": "male02_first_end" },
+
+    { "id": "male02_drink_03b", "speaker": "male02", "expression": "close", "background": "bar",
+      "text": "아뇨.\n\n그가 잔을 내려놓고 처음으로 오래 쳐다봤다.", "next": "male02_first_end" },
+
+    { "id": "male02_cafe_01", "speaker": "narration", "background": "cafe",
+      "text": "밤 열 시. 그는 아메리카노를 시켰다.\n한 모금도 마시지 않았다.", "next": "male02_cafe_02" },
+
+    { "id": "male02_cafe_02", "speaker": "male02", "expression": "neutral", "background": "cafe",
+      "text": "저 원래 소개팅 안 나가요.\n이번이 두 번째예요, 인생에서.",
+      "choices": [
+        { "text": "첫 번째는 어땠는데요?", "affection": 2, "trust": 3, "next": "male02_first_end" },
+        { "text": "그럼 이번은요?", "affection": 3, "trust": 3, "attraction": 2, "next": "male02_first_end" }
+      ] },
+
+    { "id": "male02_first_end", "speaker": "male02", "expression": "neutral", "background": "street",
+      "text": "들어가세요.",
+      "variants": [
+        { "minAffection": 5, "text": "들어가세요.\n\n…도착하면 톡 하고요." },
+        { "minAttraction": 10, "requiredFlag": "male02_drank",
+          "text": "택시 번호 찍어놨어요.\n\n…그리고 오늘 한 말들, 술 때문 아니에요." }
+      ] },
+
+    { "id": "male02_d2_01", "speaker": "narration", "background": "office",
+      "text": "엘리베이터 문이 닫히기 직전, 누군가 손을 넣어 막았다.", "next": "male02_d2_02" },
+
+    { "id": "male02_d2_02", "speaker": "male02", "expression": "neutral", "background": "office",
+      "text": "…몇 층.",
+      "variants": [
+        { "minAttraction": 10, "requiredFlag": "male02_drank",
+          "text": "…또 보네요.\n\n그는 이미 12층을 누르고 있었다." }
+      ],
+      "choices": [
+        { "text": "12층이요. 감사합니다.", "affection": 1, "trust": 3, "next": "male02_d2_polite" },
+        { "text": "제 층 알면서.", "affection": 3, "trust": 0, "attraction": 3, "setFlags": ["challengedMale02"], "next": "male02_d2_sharp" }
+      ] },
+
+    { "id": "male02_d2_polite", "speaker": "male02", "expression": "neutral", "background": "office",
+      "text": "네.", "next": "male02_d2_end" },
+
+    { "id": "male02_d2_sharp", "speaker": "male02", "expression": "smile", "background": "office",
+      "text": "…알죠.", "next": "male02_d2_end" },
+
+    { "id": "male02_d2_end", "speaker": "narration", "background": "office",
+      "text": "문이 열린다. 그는 먼저 내리라는 듯 한 걸음 물러섰다." }
+  ]
+}

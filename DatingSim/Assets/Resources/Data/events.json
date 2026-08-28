@@ -1,0 +1,38 @@
+{
+  "events": [
+    { "id": "male01_blind_date", "characterId": "male01", "title": "우주와의 소개팅",
+      "startNode": "male01_intro_01",
+      "minDay": 1, "maxDay": 99, "minAffection": 0, "minTrust": 0, "minAttraction": 0, "minStage": 0,
+      "requiredFlags": [], "forbiddenFlags": [], "repeatable": false },
+
+    { "id": "male01_d2_walk", "characterId": "male01", "title": "퇴근길 산책",
+      "startNode": "male01_d2_01",
+      "minDay": 2, "maxDay": 99, "minAffection": 0, "minTrust": 0, "minAttraction": 0, "minStage": 0,
+      "requiredFlags": [], "forbiddenFlags": [], "repeatable": false },
+
+    { "id": "male01_d3_rain", "characterId": "male01", "title": "비 오는 날",
+      "startNode": "male01_d3_01",
+      "minDay": 3, "maxDay": 99, "minAffection": 6, "minTrust": 0, "minAttraction": 0, "minStage": 1,
+      "requiredFlags": [], "forbiddenFlags": [], "repeatable": false },
+
+    { "id": "male02_blind_date", "characterId": "male02", "title": "민석과의 소개팅",
+      "startNode": "male02_intro_01",
+      "minDay": 1, "maxDay": 99, "minAffection": 0, "minTrust": 0, "minAttraction": 0, "minStage": 0,
+      "requiredFlags": [], "forbiddenFlags": [], "repeatable": false },
+
+    { "id": "male02_d2_elevator", "characterId": "male02", "title": "엘리베이터",
+      "startNode": "male02_d2_01",
+      "minDay": 2, "maxDay": 99, "minAffection": 0, "minTrust": 0, "minAttraction": 0, "minStage": 0,
+      "requiredFlags": [], "forbiddenFlags": [], "repeatable": false },
+
+    { "id": "male03_blind_date", "characterId": "male03", "title": "하준과의 소개팅",
+      "startNode": "male03_intro_01",
+      "minDay": 1, "maxDay": 99, "minAffection": 0, "minTrust": 0, "minAttraction": 0, "minStage": 0,
+      "requiredFlags": [], "forbiddenFlags": [], "repeatable": false },
+
+    { "id": "male03_d2_bookstore", "characterId": "male03", "title": "서점에서",
+      "startNode": "male03_d2_01",
+      "minDay": 2, "maxDay": 99, "minAffection": 0, "minTrust": 0, "minAttraction": 0, "minStage": 0,
+      "requiredFlags": [], "forbiddenFlags": [], "repeatable": false }
+  ]
+}

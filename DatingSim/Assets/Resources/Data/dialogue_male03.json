@@ -1,0 +1,123 @@
+{
+  "nodes": [
+    { "id": "male03_intro_01", "speaker": "narration", "background": "street",
+      "text": "톡이 왔다. 오타 하나 없는 문장이었다.", "next": "male03_intro_02" },
+
+    { "id": "male03_intro_02", "speaker": "male03", "expression": "neutral", "background": "street",
+      "text": "안녕하세요, 하준입니다.\n연락처는 지연 씨한테 받았습니다.", "next": "male03_intro_03" },
+
+    { "id": "male03_intro_03", "speaker": "male03", "expression": "neutral", "background": "street",
+      "text": "오후 3시하고 7시가 비는데,\n어느 쪽이 편하신가요?",
+      "choices": [
+        { "text": "오후 3시요.", "affection": 1, "trust": 2, "setFlags": ["male03_daytime"], "next": "male03_day_01" },
+        { "text": "오후 7시요.", "affection": 2, "trust": 0, "attraction": 2, "setFlags": ["male03_night"], "next": "male03_night_01" },
+        { "text": "둘 다 비워두면 안 돼요?", "affection": 3, "trust": 0, "attraction": 3, "next": "male03_intro_pick" }
+      ] },
+
+    { "id": "male03_intro_pick", "speaker": "male03", "expression": "close", "background": "street",
+      "text": "…그건 좀 반칙인데요.\n\n그럼 7시로 하겠습니다.",
+      "setFlags": ["male03_night"], "next": "male03_night_01" },
+
+    { "id": "male03_day_01", "speaker": "narration", "background": "cafe",
+      "text": "오후 세 시. 창가에서 책을 읽고 있었다.\n소매는 팔꿈치까지 걷혀 있었다.", "next": "male03_day_02" },
+
+    { "id": "male03_day_02", "speaker": "male03", "expression": "neutral", "background": "cafe",
+      "text": "오셨네요.\n먼저 시킬까 하다가, 취향을 몰라서 기다렸어요.",
+      "choices": [
+        { "text": "물어보면 되죠.", "affection": 2, "trust": 3, "next": "male03_day_03a" },
+        { "text": "맞혀보세요.", "affection": 3, "trust": 1, "attraction": 2, "next": "male03_day_03b" },
+        { "text": "무슨 책이에요?", "affection": 2, "trust": 3, "setFlags": ["askedAboutBook"], "next": "male03_day_03c" }
+      ] },
+
+    { "id": "male03_day_03a", "speaker": "male03", "expression": "smile", "background": "cafe",
+      "text": "그러네요.\n제가 쓸데없이 신중할 때가 있어요.", "next": "male03_first_end" },
+
+    { "id": "male03_day_03b", "speaker": "male03", "expression": "neutral", "background": "cafe",
+      "text": "…따뜻한 거.\n\n맞았다. 그는 별로 놀라지 않았다.", "next": "male03_first_end" },
+
+    { "id": "male03_day_03c", "speaker": "male03", "expression": "smile", "background": "cafe",
+      "text": "결말이 좀 불친절한 책이에요.\n다 읽으면 빌려드릴게요.", "next": "male03_first_end" },
+
+    { "id": "male03_night_01", "speaker": "narration", "background": "restaurant",
+      "text": "저녁 일곱 시. 예약이 되어 있었다.\n안쪽 조용한 자리였다.", "next": "male03_night_02" },
+
+    { "id": "male03_night_02", "speaker": "male03", "expression": "neutral", "background": "restaurant",
+      "text": "여기 시끄럽지 않아서 좋아합니다.\n대화가 들려야 하니까요.", "next": "male03_night_03" },
+
+    { "id": "male03_night_03", "speaker": "narration", "background": "restaurant",
+      "text": "그는 질문을 많이 했고, 대답을 오래 기억했다.\n두 시간이 십 분처럼 지나갔다.", "next": "male03_night_04" },
+
+    { "id": "male03_night_04", "speaker": "male03", "expression": "neutral", "background": "restaurant",
+      "text": "시간이 벌써 이렇게 됐네요.\n더 있어도 되는지 물어봐도 될까요?",
+      "choices": [
+        { "text": "한잔 더 해요.", "affection": 2, "trust": 0, "attraction": 5, "setFlags": ["male03_drank"], "next": "male03_drink_01" },
+        { "text": "카페 가서 얘기해요.", "affection": 2, "trust": 4, "next": "male03_cafe_01" },
+        { "text": "오늘은 여기까지 할게요.", "affection": 0, "trust": 3, "next": "male03_first_end" }
+      ] },
+
+    { "id": "male03_drink_01", "speaker": "narration", "background": "bar",
+      "text": "와인바. 두 잔째에서 그는 안경을 벗어 테이블에 놓았다.\n말이 조금 느려졌다.", "next": "male03_drink_02" },
+
+    { "id": "male03_drink_02", "speaker": "male03", "expression": "close", "background": "bar",
+      "text": "저는 사람을 오래 보고 판단하는 편인데요.\n오늘은 좀 빨랐습니다.",
+      "choices": [
+        { "text": "얼마나 빨랐는데요?", "affection": 3, "trust": 0, "attraction": 6, "next": "male03_drink_03a" },
+        { "text": "판단이 어떻게 났는데요?", "affection": 4, "trust": 2, "attraction": 4, "next": "male03_drink_03b" }
+      ] },
+
+    { "id": "male03_drink_03a", "speaker": "male03", "expression": "close", "background": "bar",
+      "text": "문 열고 들어오실 때요.\n\n…이건 술 탓으로 해두죠.", "next": "male03_first_end" },
+
+    { "id": "male03_drink_03b", "speaker": "male03", "expression": "close", "background": "bar",
+      "text": "지금 말하면 재미없잖아요.\n\n안경을 다시 쓰면서, 그는 웃음을 감추지 못했다.", "next": "male03_first_end" },
+
+    { "id": "male03_cafe_01", "speaker": "narration", "background": "cafe",
+      "text": "밤 열 시의 카페. 그는 아까 하던 얘기를 정확히 이어서 꺼냈다.", "next": "male03_cafe_02" },
+
+    { "id": "male03_cafe_02", "speaker": "male03", "expression": "neutral", "background": "cafe",
+      "text": "아까 일 얘기하실 때 표정이 좋았어요.\n그거 오래 하실 것 같더라고요.",
+      "choices": [
+        { "text": "그런 것도 봐요?", "affection": 2, "trust": 4, "next": "male03_first_end" },
+        { "text": "하준 씨는요?", "affection": 3, "trust": 4, "next": "male03_first_end" }
+      ] },
+
+    { "id": "male03_first_end", "speaker": "male03", "expression": "neutral", "background": "street",
+      "text": "오늘 감사했습니다. 조심히 들어가세요.",
+      "variants": [
+        { "minAffection": 5, "text": "오늘 감사했습니다.\n\n…다음 얘기가 남아서요. 또 뵙죠." },
+        { "minAttraction": 8, "requiredFlag": "male03_drank",
+          "text": "저 오늘 말이 많았죠.\n\n다음에는 {player} 씨 얘기만 들을게요." }
+      ] },
+
+    { "id": "male03_d2_01", "speaker": "narration", "background": "bookstore",
+      "text": "서점 구석. 마지막 한 권을 동시에 잡았다.", "next": "male03_d2_02" },
+
+    { "id": "male03_d2_02", "speaker": "male03", "expression": "neutral", "background": "bookstore",
+      "text": "이 책, 결말이 좀 불친절해요.\n그래도 괜찮으면 가져가세요.",
+      "variants": [
+        { "minTrust": 6, "requiredFlag": "askedAboutBook",
+          "text": "이 책이네요.\n\n…빌려준다고 했는데, 먼저 사버리시면 곤란한데요." }
+      ],
+      "choices": [
+        { "text": "불친절한 결말 좋아해요.", "affection": 3, "trust": 4, "setFlags": ["likesOpenEnding"], "next": "male03_d2_a" },
+        { "text": "그럼 스포일러부터 하고 가세요.", "affection": 3, "trust": 1, "attraction": 2, "next": "male03_d2_b" },
+        { "text": "양보할게요.", "affection": 1, "trust": 4, "next": "male03_d2_c" }
+      ] },
+
+    { "id": "male03_d2_a", "speaker": "male03", "expression": "smile", "background": "bookstore",
+      "text": "…그렇게 답하는 사람은 드문데. 재밌네요.", "next": "male03_d2_end" },
+
+    { "id": "male03_d2_b", "speaker": "male03", "expression": "neutral", "background": "bookstore",
+      "text": "그건 좀 잔인한 부탁인데요.\n다 읽고 나서 물어봐요. 그때 얘기해줄게요.", "next": "male03_d2_end" },
+
+    { "id": "male03_d2_c", "speaker": "male03", "expression": "neutral", "background": "bookstore",
+      "text": "양보를 이렇게 빨리 하는 사람은,\n보통 원하는 걸 잘 말 안 하죠.", "next": "male03_d2_end" },
+
+    { "id": "male03_d2_end", "speaker": "male03", "expression": "neutral", "background": "bookstore",
+      "text": "먼저 갈게요. 다음에 또 봐요.",
+      "variants": [
+        { "minTrust": 6, "requiredFlag": "likesOpenEnding",
+          "text": "먼저 갈게요.\n\n…아, 저장은 뭐라고 해둘까요. 이름 말고." }
+      ] }
+  ]
+}

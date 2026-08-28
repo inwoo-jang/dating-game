@@ -1,0 +1,62 @@
+{
+  "friendName": "지연",
+  "notificationPreview": "야 너 소개받을래?",
+  "notificationMoreCount": 3,
+  "messages": [
+    { "type": "them", "text": "야", "delay": 0.4 },
+    { "type": "them", "text": "너 소개받을래?" },
+    { "type": "them", "text": "아니 내가 아는 오빠들 셋 있는데" },
+    { "type": "them", "text": "진짜 다 괜찮아서 누구 줄지 고민됨ㅋㅋㅋ" },
+    { "type": "them", "text": "일단 봐봐", "delay": 0.9 },
+
+    {
+      "type": "card",
+      "characterId": "male01",
+      "cardName": "우주 · 28",
+      "cardInfo": "187cm · 82kg\n헬스 트레이너\n운동, 강아지 산책",
+      "delay": 0.9
+    },
+    { "type": "them", "text": "1번은 몸 개좋음~", "delay": 0.5 },
+
+    {
+      "type": "card",
+      "characterId": "male02",
+      "cardName": "민석 · 32",
+      "cardInfo": "189cm · 74kg\n패션 브랜드 MD\n러닝, 필름 사진",
+      "delay": 1.0
+    },
+    { "type": "them", "text": "2번은 개섹시해~", "delay": 0.5 },
+
+    {
+      "type": "card",
+      "characterId": "male03",
+      "cardName": "하준 · 33",
+      "cardInfo": "184cm · 78kg\n변리사\n독서, 클라이밍",
+      "delay": 1.0
+    },
+    { "type": "them", "text": "3번은 뇌섹남이야~", "delay": 0.5 },
+
+    { "type": "them", "text": "어때", "delay": 1.0 },
+    {
+      "type": "choice",
+      "choices": [
+        { "text": "셋 다 줘", "setFlag": "prologueGreedy" },
+        { "text": "음… 좀 봐야겠는데", "setFlag": "prologueCautious" },
+        { "text": "너 나한테 뭐 잘못했냐", "setFlag": "prologueSuspicious" }
+      ]
+    },
+    { "type": "them", "text": "ㅋㅋㅋㅋㅋㅋ", "delay": 0.4 },
+    { "type": "them", "text": "그럴 줄 알았어" },
+    { "type": "them", "text": "셋 다 연락처 줄게. 알아서 골라" },
+
+    { "type": "them", "text": "아 맞다", "delay": 0.9 },
+    { "type": "input", "text": "너 이름 뭐라고 저장해놨더라", "delay": 0.5 },
+
+    { "type": "them", "text": "ㅇㅋ {player}", "delay": 0.6 },
+    { "type": "them", "text": "오빠들한테 그렇게 말해둘게" },
+    { "type": "them", "text": "다음 주에 다들 바빠져서" },
+    { "type": "them", "text": "딱 일주일이야", "delay": 0.8 },
+    { "type": "them", "text": "잘해봐라 ㅋㅋ" },
+    { "type": "end" }
+  ]
+}

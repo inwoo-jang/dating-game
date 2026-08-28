@@ -1,0 +1,40 @@
+# ---- Unity ----
+DatingSim/[Ll]ibrary/
+DatingSim/[Tt]emp/
+DatingSim/[Oo]bj/
+DatingSim/[Bb]uild/
+DatingSim/[Bb]uilds/
+DatingSim/[Ll]ogs/
+DatingSim/[Uu]ser[Ss]ettings/
+DatingSim/[Mm]emoryCaptures/
+DatingSim/[Rr]ecordings/
+DatingSim/Assets/AssetStoreTools*
+
+# Unity가 자동 생성하는 IDE 프로젝트 파일
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ---- 에디터 / OS ----
+.vs/
+.idea/
+.vscode/
+.DS_Store
+sysinfo.txt
+
+# ---- 빌드 산출물 ----
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# docs/ 는 GitHub Pages 배포본이므로 커밋한다 (무시하지 않음)

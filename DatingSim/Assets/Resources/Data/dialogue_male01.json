@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    { "id": "male01_intro_01", "speaker": "narration", "background": "street",
+      "text": "지연이가 준 번호를 저장하자마자, 톡이 왔다.", "next": "male01_intro_02" },
+
+    { "id": "male01_intro_02", "speaker": "male01", "expression": "smile", "background": "street",
+      "text": "안녕하세요, 우주입니다.\n지연이한테 얘기 많이 들었어요ㅎㅎ", "next": "male01_intro_03" },
+
+    { "id": "male01_intro_03", "speaker": "male01", "expression": "smile", "background": "street",
+      "text": "이번 주에 언제가 편하세요?\n저는 {player} 씨한테 맞출게요.",
+      "choices": [
+        { "text": "오후 3시에 봬요.", "affection": 1, "trust": 2, "setFlags": ["male01_daytime"], "next": "male01_day_01" },
+        { "text": "오후 7시에 봬요.", "affection": 2, "trust": 0, "attraction": 2, "setFlags": ["male01_night"], "next": "male01_night_01" },
+        { "text": "우주 씨가 정해요.", "affection": 2, "trust": 1, "next": "male01_intro_pick" }
+      ] },
+
+    { "id": "male01_intro_pick", "speaker": "male01", "expression": "smile", "background": "street",
+      "text": "음… 그럼 7시요.\n낮에 보면 시간이 너무 빨리 갈 것 같아서요.",
+      "setFlags": ["male01_night"], "next": "male01_night_01" },
+
+    { "id": "male01_day_01", "speaker": "narration", "background": "cafe",
+      "text": "오후 세 시. 창가 자리에 이미 앉아 있다.\n십 분은 일찍 온 얼굴이다.", "next": "male01_day_02" },
+
+    { "id": "male01_day_02", "speaker": "male01", "expression": "smile", "background": "cafe",
+      "text": "저 좀 일찍 왔어요.\n아, 이런 건 티 내면 안 되는 건가?",
+      "choices": [
+        { "text": "몇 시에 오셨는데요?", "affection": 2, "trust": 2, "next": "male01_day_03a" },
+        { "text": "티 내도 돼요.", "affection": 3, "trust": 1, "attraction": 1, "next": "male01_day_03b" },
+        { "text": "긴장했어요?", "affection": 2, "trust": 0, "attraction": 2, "setFlags": ["teasedMale01"], "next": "male01_day_03c" }
+      ] },
+
+    { "id": "male01_day_03a", "speaker": "male01", "expression": "neutral", "background": "cafe",
+      "text": "두 시 사십 분이요.\n…아니 그건 좀 그런가. 두 시 오십 분이요.", "next": "male01_first_end" },
+
+    { "id": "male01_day_03b", "speaker": "male01", "expression": "smile", "background": "cafe",
+      "text": "그럼 티 낼게요.\n오늘 아침부터 기다렸어요.", "next": "male01_first_end" },
+
+    { "id": "male01_day_03c", "speaker": "male01", "expression": "smile", "background": "cafe",
+      "text": "네. 지금도 하고 있어요.\n숨기는 거 잘 못해서요, 제가.", "next": "male01_first_end" },
+
+    { "id": "male01_night_01", "speaker": "narration", "background": "street",
+      "text": "저녁 일곱 시. 멀리서부터 손을 크게 흔든다.", "next": "male01_night_02" },
+
+    { "id": "male01_night_02", "speaker": "male01", "expression": "smile", "background": "restaurant",
+      "text": "배고프죠? 여기 진짜 맛있어요.\n제가 세 번은 와봤어요.", "next": "male01_night_03" },
+
+    { "id": "male01_night_03", "speaker": "narration", "background": "restaurant",
+      "text": "밥을 먹는 내내 잘 웃었다.\n접시가 비었고, 아직 아홉 시가 안 됐다.", "next": "male01_night_04" },
+
+    { "id": "male01_night_04", "speaker": "male01", "expression": "smile", "background": "restaurant",
+      "text": "아직 이른데… 어떻게 할래요?",
+      "choices": [
+        { "text": "한잔 더 해요.", "affection": 2, "trust": 0, "attraction": 5, "setFlags": ["male01_drank"], "next": "male01_drink_01" },
+        { "text": "카페 가서 얘기해요.", "affection": 2, "trust": 4, "next": "male01_cafe_01" },
+        { "text": "오늘은 여기까지 할게요.", "affection": 0, "trust": 2, "next": "male01_first_end" }
+      ] },
+
+    { "id": "male01_drink_01", "speaker": "narration", "background": "bar",
+      "text": "포장마차. 소주 한 병이 반쯤 비었다.\n아까보다 목소리가 한 톤 낮아져 있다.", "next": "male01_drink_02" },
+
+    { "id": "male01_drink_02", "speaker": "male01", "expression": "close", "background": "bar",
+      "text": "저 원래 이렇게 말 많은 사람 아니에요.",
+      "choices": [
+        { "text": "그럼 지금은 왜요?", "affection": 3, "trust": 0, "attraction": 5, "next": "male01_drink_03a" },
+        { "text": "말 많은 거 좋은데요.", "affection": 4, "trust": 2, "attraction": 3, "next": "male01_drink_03b" }
+      ] },
+
+    { "id": "male01_drink_03a", "speaker": "male01", "expression": "close", "background": "bar",
+      "text": "…{player} 씨가 자꾸 웃으니까요.\n\n잔을 내려놓는 소리가 유난히 크게 들렸다.", "next": "male01_first_end" },
+
+    { "id": "male01_drink_03b", "speaker": "male01", "expression": "close", "background": "bar",
+      "text": "다행이다.\n오늘 밤에 계속 그럴 것 같았거든요.", "next": "male01_first_end" },
+
+    { "id": "male01_cafe_01", "speaker": "narration", "background": "cafe",
+      "text": "밤 열 시의 카페. 사람이 거의 없다.", "next": "male01_cafe_02" },
+
+    { "id": "male01_cafe_02", "speaker": "male01", "expression": "neutral", "background": "cafe",
+      "text": "저 사실 소개팅 처음이에요.\n잘하고 있는 건지 모르겠어요.",
+      "choices": [
+        { "text": "잘하고 있어요.", "affection": 3, "trust": 4, "next": "male01_first_end" },
+        { "text": "저도 처음이에요.", "affection": 2, "trust": 5, "next": "male01_first_end" }
+      ] },
+
+    { "id": "male01_first_end", "speaker": "male01", "expression": "smile", "background": "street",
+      "text": "오늘 즐거웠어요. 조심히 들어가요.",
+      "variants": [
+        { "minAffection": 5, "text": "오늘 즐거웠어요.\n다음에도… 같이 볼래요?" },
+        { "minAttraction": 8, "requiredFlag": "male01_drank",
+          "text": "택시 잡아줄게요.\n\n…아, 손이요. 사람이 많아서." }
+      ] },
+
+    { "id": "male01_d2_01", "speaker": "narration", "background": "street",
+      "text": "퇴근길. 뒤에서 누가 뛰어오는 소리가 난다.", "next": "male01_d2_02" },
+
+    { "id": "male01_d2_02", "speaker": "male01", "expression": "smile", "background": "street",
+      "text": "같이 가요! 저 방향 같잖아요.",
+      "variants": [
+        { "minAttraction": 8, "requiredFlag": "male01_drank",
+          "text": "같이 가요!\n…그날 술 마시고 제가 무슨 말 했는지 기억나요? 저는 나요." }
+      ],
+      "choices": [
+        { "text": "매일 이 시간에 나와요?", "affection": 2, "trust": 3, "next": "male01_d2_a" },
+        { "text": "기다린 거 아니에요?", "affection": 3, "trust": 0, "attraction": 3, "setFlags": ["teasedMale01"], "next": "male01_d2_b" }
+      ] },
+
+    { "id": "male01_d2_a", "speaker": "male01", "expression": "neutral", "background": "street",
+      "text": "요즘은요.\n…이유는 굳이 말 안 할게요.", "next": "male01_d2_end" },
+
+    { "id": "male01_d2_b", "speaker": "male01", "expression": "close", "background": "street",
+      "text": "티 났어요?\n아 진짜, 표정 관리 좀 해야 되는데.", "next": "male01_d2_end" },
+
+    { "id": "male01_d2_end", "speaker": "narration", "background": "street",
+      "text": "갈림길에서 그가 한 박자 늦게 손을 흔들었다." },
+
+    { "id": "male01_d3_01", "speaker": "narration", "background": "street",
+      "text": "비가 쏟아진다. 우산이 없다.", "next": "male01_d3_02" },
+
+    { "id": "male01_d3_02", "speaker": "male01", "expression": "neutral", "background": "street",
+      "text": "우산 하나뿐인데…\n뭐, 어차피 다 젖었으니까.",
+      "choices": [
+        { "text": "그럼 같이 써요.", "affection": 5, "trust": 3, "attraction": 4, "setFlags": ["sharedUmbrella"], "next": "male01_d3_end" },
+        { "text": "먼저 가요. 저는 뛰면 돼요.", "affection": 1, "trust": 5, "next": "male01_d3_end" }
+      ] },
+
+    { "id": "male01_d3_end", "speaker": "male01", "expression": "smile", "background": "street",
+      "text": "…감기 걸리지 말고요.",
+      "variants": [
+        { "minAffection": 12, "requiredFlag": "sharedUmbrella",
+          "text": "어깨 다 젖었잖아요.\n다음엔 우산 두 개 챙길게요.\n\n…아니다. 하나만 챙길까." }
+      ] }
+  ]
+}
