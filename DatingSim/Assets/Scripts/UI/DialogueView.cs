@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using DatingSim.Character;
 using DatingSim.Core;
 using DatingSim.Dialogue;
+using DatingSim.Environment;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -84,15 +85,33 @@ namespace DatingSim.UI
                 characterImage.enabled = sprite != null;
             }
 
-            if (background != null && !string.IsNullOrEmpty(node.background))
-            {
-                var bg = Resources.Load<Sprite>($"Backgrounds/{node.background}");
-                if (bg != null) background.sprite = bg;
-            }
+            ApplyBackground(node.background);
 
             _fullText = text;
             if (_typing != null) StopCoroutine(_typing);
             _typing = StartCoroutine(TypeRoutine());
+        }
+
+        /// <summary>
+        /// 3D 세트가 있으면 그걸 쓰고, 없으면 2D 배경 이미지로 넘어간다.
+        /// 장소를 하나씩 3D로 바꿔가는 중에도 게임이 안 깨지도록.
+        /// </summary>
+        void ApplyBackground(string key)
+        {
+            if (string.IsNullOrEmpty(key)) return;
+
+            var manager = BackgroundManager.Instance;
+            if (manager != null && manager.Show(key))
+            {
+                // 3D가 비쳐 보이도록 2D 배경 판을 치운다.
+                if (background != null) background.enabled = false;
+                return;
+            }
+
+            if (background == null) return;
+            background.enabled = true;
+            var sprite = Resources.Load<Sprite>($"Backgrounds/{key}");
+            if (sprite != null) background.sprite = sprite;
         }
 
         IEnumerator TypeRoutine()
