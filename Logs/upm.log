@@ -1,0 +1,18 @@
+[2026-08-28T05:34:27.647Z][INFO] Command-line: /Applications/Unity/Hub/Editor/6000.5.10f1/Unity.app/Contents/Helpers/PackageManager/Server/UnityPackageManager server -s 78922 --ipc-path /tmp/Unity-Upm-78922.sock -l 2 --log-file /Users/jang-in-woo/dating-game/Logs/upm.log
+[2026-08-28T05:34:27.655Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-78922.sock).
+[2026-08-28T05:34:27.655Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-78922.
+[2026-08-28T05:34:30.048Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-28T05:34:30.049Z][INFO] project:list-packages --> 404 (1 ms)
+[2026-08-28T05:34:30.114Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-28T05:34:30.115Z][INFO] project:list-packages --> 404 (1 ms)
+[2026-08-28T05:34:30.126Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-08-28T05:34:30.127Z][INFO] config:project:get-registries --> 404 (1 ms)
+[2026-08-28T05:34:30.530Z][INFO] project:update-dependencies <-- Request received
+params: {}
+[2026-08-28T05:34:30.550Z][INFO] project:update-dependencies --> 200 (20 ms)
+[2026-08-28T05:34:30.574Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-08-28T05:34:31.009Z][INFO] project:resolve-packages --> 200 (435 ms)
