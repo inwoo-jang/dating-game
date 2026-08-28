@@ -1,3 +1,12 @@
+# ---- 저장소 루트 (Unity가 실수로 여기를 프로젝트로 열었을 때 생기는 것들) ----
+# 진짜 Unity 프로젝트는 DatingSim/ 이다. 루트에는 Unity 파일이 있으면 안 된다.
+/Assets/
+/Library/
+/Logs/
+/Packages/
+/ProjectSettings/
+/UserSettings/
+
 # ---- Unity ----
 DatingSim/[Ll]ibrary/
 DatingSim/[Tt]emp/
