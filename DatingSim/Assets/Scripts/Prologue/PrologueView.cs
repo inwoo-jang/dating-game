@@ -126,12 +126,9 @@ namespace DatingSim.Prologue
 
                     case "input":
                         AddBubble(rowThemTemplate, Format(msg.text));
-                        _waiting = true;
                         _skipping = false;
-                        inputBar.SetActive(true);
-                        nameInput.text = string.Empty;
-                        nameInput.ActivateInputField();
-                        while (_waiting) yield return null;
+                        ScrollToBottom();
+                        yield return AskNameRoutine();
                         break;
 
                     case "end":
@@ -224,13 +221,39 @@ namespace DatingSim.Prologue
             }
         }
 
+        /// <summary>
+        /// 이름을 받는다. WebGL에서는 Unity 입력창 대신 진짜 HTML input을 띄운다.
+        /// Unity의 InputField가 브라우저 IME 조합을 못 받아 한글이 낱자로 깨지기 때문이다.
+        /// </summary>
+        IEnumerator AskNameRoutine()
+        {
+            _waiting = true;
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+            NativeInput.Open("이름 입력", 8);
+            while (!NativeInput.IsDone()) yield return null;
+
+            string typed = NativeInput.GetValue();
+            NativeInput.Close();
+            CommitName(typed);
+#else
+            inputBar.SetActive(true);
+            nameInput.text = string.Empty;
+            nameInput.ActivateInputField();
+            while (_waiting) yield return null;
+#endif
+        }
+
+        /// <summary>Unity 입력창(에디터·데스크톱)에서 전송 버튼을 눌렀을 때.</summary>
         void SubmitName()
         {
             if (!_waiting || !inputBar.activeSelf) return;
+            CommitName(nameInput.text);
+        }
 
-            string name = nameInput.text;
-            if (string.IsNullOrWhiteSpace(name)) name = "나";
-            name = name.Trim();
+        void CommitName(string typed)
+        {
+            string name = string.IsNullOrWhiteSpace(typed) ? "나" : typed.Trim();
 
             var gm = GameManager.Instance;
             if (gm != null) gm.State.playerName = name;
