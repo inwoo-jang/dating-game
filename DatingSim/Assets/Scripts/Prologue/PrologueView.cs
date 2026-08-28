@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Text;
 using DatingSim.Core;
 using TMPro;
 using UnityEngine;
@@ -254,6 +255,9 @@ namespace DatingSim.Prologue
         void CommitName(string typed)
         {
             string name = string.IsNullOrWhiteSpace(typed) ? "나" : typed.Trim();
+
+            // 분해형(NFD) 한글이 들어오면 TMP가 자모를 낱자로 그린다. 조합형으로 맞춘다.
+            name = name.Normalize(NormalizationForm.FormC);
 
             var gm = GameManager.Instance;
             if (gm != null) gm.State.playerName = name;

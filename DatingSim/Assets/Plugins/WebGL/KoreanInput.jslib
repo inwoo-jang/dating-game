@@ -38,7 +38,13 @@ mergeInto(LibraryManager.library, {
 
     var submit = function () {
       if (window.__krDone) return;
-      window.__krValue = input.value || '';
+      var v = input.value || '';
+      // macOS는 한글을 분해형(NFD)으로 넘기는 경우가 있다.
+      // 그러면 "한"이 ㅎ+ㅏ+ㄴ 세 코드포인트로 저장되고,
+      // TMP는 자모를 합쳐 그리지 않으므로 화면에 낱자로 보인다.
+      // 조합형(NFC)으로 정규화해서 넘긴다.
+      if (v.normalize) v = v.normalize('NFC');
+      window.__krValue = v;
       window.__krDone = true;
     };
 
