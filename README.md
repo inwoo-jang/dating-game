@@ -63,6 +63,12 @@ Unity Hub에서 `DatingSim` 폴더를 열고:
 git add docs && git commit -m "deploy" && git push
 ```
 
+## 만든 범위와 한계
+
+- 개인 프로젝트다. 게임 기획, 호감·신뢰·끌림 세 축에 따른 대화 분기 설계, Unity 구현과 WebGL 배포를 직접 했다.
+- 캐릭터 이미지는 AI 생성물이다.
+- 7일 진행과 엔딩 4종까지 구현했다. 외부 사용자 테스트는 하지 않았다.
+
 ## 라이선스 / 크레딧
 
 - 폰트: [Nanum Gothic](https://fonts.google.com/specimen/Nanum+Gothic) (SIL Open Font License 1.1)
